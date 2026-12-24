@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Bhuvan H S. Machine learning, biosignals and embedded systems." width="100%">
+<img src="header.svg" alt="Bhuvan H S. Building ideas into impactful solutions. Innovation, technology and a mindset to build. Android development, machine learning, AI and data science, leadership and innovation." width="100%">
 
 I'm a final-year Computer Science and Business Systems student at **Malnad College of Engineering**, Hassan, Karnataka.
 
