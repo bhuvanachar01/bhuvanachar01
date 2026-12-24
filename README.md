@@ -1,6 +1,10 @@
-<img src="header.svg" alt="Bhuvan. Machine learning, biosignals and embedded systems." width="100%">
+<img src="header.svg" alt="Bhuvan H S. Machine learning, biosignals and embedded systems." width="100%">
+
+I'm a final-year Computer Science and Business Systems student at **Malnad College of Engineering**, Hassan, Karnataka.
 
 I build stress-detection systems end to end: sensor firmware, signal processing, model training and the app that shows the result.
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/bhuvan-h-s-96a775374/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -16,7 +20,7 @@ I build stress-detection systems end to end: sensor firmware, signal processing,
 
 ### [Mindpulse](https://github.com/bhuvanachar01/mindpulse)
 
-A wearable stress-monitoring prototype. Custom ESP32-S3 firmware streams ECG and skin-response signals over Bluetooth Low Energy to an Android app, which records them and runs a CNN-BiLSTM model on the phone.
+My final-year team project, for which I built the Android app. It is a wearable stress-monitoring prototype: custom ESP32-S3 firmware streams ECG and skin-response signals over Bluetooth Low Energy to an Android app, which records them and runs a CNN-BiLSTM model on the phone.
 
 **Built with:** Kotlin, Jetpack Compose, C++, ESP32-S3, Bluetooth LE, PyTorch
 
