@@ -3,14 +3,22 @@
 I build stress-detection systems end to end: sensor firmware, signal processing, model training and the app that shows the result.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
 ## Featured projects
+
+### [Mindpulse](https://github.com/bhuvanachar01/mindpulse)
+
+A wearable stress-monitoring prototype. Custom ESP32-S3 firmware streams ECG and skin-response signals over Bluetooth Low Energy to an Android app, which records them and runs a CNN-BiLSTM model on the phone.
+
+**Built with:** Kotlin, Jetpack Compose, C++, ESP32-S3, Bluetooth LE, PyTorch
 
 <table>
 <tr>
@@ -18,7 +26,7 @@ I build stress-detection systems end to end: sensor firmware, signal processing,
 
 ### [AIMH Stress Monitor](https://github.com/bhuvanachar01/aimh-stress-monitor)
 
-Estimates stress from ECG and respiration. An Arduino UNO R4 WiFi streams live sensor data over Wi-Fi, and a desktop tool trains XGBoost models on heart-rate-variability and breathing features.
+The earlier prototype behind Mindpulse. Estimates stress from ECG and respiration. An Arduino UNO R4 WiFi streams live sensor data over Wi-Fi, and a desktop tool trains XGBoost models on heart-rate-variability and breathing features.
 
 **Built with:** C++, Arduino, Python, XGBoost, NeuroKit2
 
@@ -37,7 +45,8 @@ Finds faces in a live webcam feed, classifies each expression with a convolution
 
 ## What I work on
 
+- **Mobile:** Android apps with Kotlin and Jetpack Compose
 - **Biosignals:** ECG and respiration capture, filtering, and heart-rate-variability features
 - **Machine learning:** gradient-boosted trees and convolutional neural networks
 - **Computer vision:** face detection and expression classification
-- **Embedded systems:** SPI sensors, Wi-Fi streaming and Arduino firmware
+- **Embedded systems:** ESP32-S3 and Arduino firmware, SPI sensors, Bluetooth LE and Wi-Fi streaming
